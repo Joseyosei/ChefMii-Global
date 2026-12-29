@@ -33,15 +33,15 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
     title: {
         template: '%s | ChefMii Global',
-        default: 'ChefMii Global – Hire a Master Private Chef Worldwide',
+        default: 'ChefMii Global – Explore Private Dining',
     },
-    description: 'ChefMii Global connects you with Michelin-trained private chefs globally. 100% Stripe Escrow Protection, split-billing, and ChefTV culinary streaming.',
-    keywords: ['private chef', 'chef booking', 'personal chef', 'chef marketplace', 'escrow dining', 'michelin chef hire', 'chefmii global'],
+    description: 'Explore the ChefMii Global private dining platform prototype, sample chef profiles, and early access.',
+    keywords: ['private chef', 'chef booking', 'personal chef', 'chef marketplace', 'chefmii global'],
     authors: [{ name: 'ChefMii Global' }],
     manifest: '/manifest.json',
     openGraph: {
-        title: 'ChefMii Global – Hire a Master Private Chef Worldwide',
-        description: 'Connect with verified master chefs globally with 100% Escrow Protection.',
+        title: 'ChefMii Global – Explore Private Dining',
+        description: 'Explore private dining, sample chef profiles, and early access.',
         type: 'website',
         locale: 'en_US',
         siteName: 'ChefMii Global',
@@ -67,7 +67,7 @@ const JSON_LD = {
             'name': 'ChefMii Global',
             'url': 'https://chefmii.com',
             'logo': 'https://chefmii.com/icon.png',
-            'description': 'Global luxury private chef booking marketplace with Stripe Escrow protection.',
+            'description': 'Private dining discovery and booking platform prototype.',
             'sameAs': [
                 'https://twitter.com/chefmii',
                 'https://instagram.com/chefmii',

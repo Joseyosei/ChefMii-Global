@@ -46,7 +46,7 @@ export const INITIAL_REVIEWS: ChefReview[] = [
         rating: 5,
         eventType: 'Executive Board Dinner (12 Guests)',
         date: 'August 10, 2026',
-        comment: 'Chef Yuki flew in direct bluefin tuna and Hokkaido uni for our partner closing celebration. The precision, knife work, and sake pairings were world-class. Stripe escrow billing was completely effortless.',
+        comment: 'Chef Yuki flew in direct bluefin tuna and Hokkaido uni for our partner closing celebration. The precision, knife work, and sake pairings were world-class. The sample billing experience was straightforward.',
         verified: true,
         dishHighlight: 'Otoro Fatty Tuna & Hokkaido Uni Grand Box',
         dishPhoto: '/images/orders/order_japanese_sushi.png'

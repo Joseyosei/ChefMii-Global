@@ -11,8 +11,8 @@ import {
 const CHEF_BENEFITS = [
     {
         icon: DollarSign,
-        title: 'Keep Up to 90% of Earnings',
-        desc: 'Set your own hourly rates and menu pricing. Automated instant Stripe bank payouts within 24 hours of dinner completion.',
+        title: 'Set Your Pricing',
+        desc: 'Explore chef pricing and Stripe payout features; confirm applicable fees and timing before accepting work.',
     },
     {
         icon: Calendar,
@@ -21,8 +21,8 @@ const CHEF_BENEFITS = [
     },
     {
         icon: ShieldCheck,
-        title: '100% Escrow & Insurance Protection',
-        desc: 'Zero risk of client payment defaults. All funds are secured in advance via Stripe Escrow with comprehensive liability coverage.',
+        title: 'Payment Information',
+        desc: 'The booking system uses Stripe payment processing. Stripe does not provide escrow services; confirm insurance and payment arrangements for each event.',
     },
     {
         icon: Sparkles,
@@ -45,7 +45,7 @@ export default function BecomeAChefPage() {
                         Earn on Your Own Terms. Share Your Culinary Passion.
                     </h1>
                     <p className="text-base sm:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed mb-8">
-                        Join an elite roster of Michelin-trained culinary artists. We handle payment escrow, client insurance, and marketing so you can focus on cooking.
+                        Explore the ChefMii Global chef onboarding concept and share your interest. Payment, insurance and availability should be verified before agreeing to an event.
                     </p>
                     <div className="flex flex-wrap items-center justify-center gap-4">
                         <Link
@@ -84,9 +84,9 @@ export default function BecomeAChefPage() {
                     <div className="p-8 sm:p-12 rounded-3xl bg-stone-900 text-white border border-stone-800 shadow-2xl">
                         <div className="max-w-2xl mb-8">
                             <span className="text-xs font-bold uppercase tracking-wider text-terracotta">Excellence Standards</span>
-                            <h2 className="text-2xl sm:text-3xl font-serif font-bold mt-1 mb-3">Our 7-Stage Vetting Process</h2>
+                            <h2 className="text-2xl sm:text-3xl font-serif font-bold mt-1 mb-3">Chef Onboarding Areas</h2>
                             <p className="text-sm text-stone-300">
-                                To ensure the ultimate dining experience for our hosts, all prospective chefs complete our culinary audition and background review.
+                                The following are example credential review areas, not a claim that any chef has passed these checks.
                             </p>
                         </div>
 
@@ -101,11 +101,11 @@ export default function BecomeAChefPage() {
                             </div>
                             <div className="p-4 rounded-xl bg-stone-800/80 border border-stone-700/80 space-y-1">
                                 <p className="font-bold text-white">3. Knife Skills & Blind Tasting Audition</p>
-                                <p>In-person or video panel assessment by our Culinary Advisory Board.</p>
+                                <p>An example of how culinary skills could be assessed.</p>
                             </div>
                             <div className="p-4 rounded-xl bg-stone-800/80 border border-stone-700/80 space-y-1">
                                 <p className="font-bold text-white">4. DBS & Identity Verification</p>
-                                <p>Comprehensive criminal background & identity checks for in-home safety.</p>
+                                <p>Confirm applicable identity and background checks before in-home events.</p>
                             </div>
                         </div>
 

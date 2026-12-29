@@ -202,7 +202,7 @@ export default function ChefProfileAndBooking() {
 
     // Chat state
     const [messages, setMessages] = useState<Array<{ id: number; text: string; sender: 'user' | 'chef' }>>([
-        { id: 1, text: "Hello! I'm happy to customize our menu for any dietary preferences or occasions. What are you planning?", sender: 'chef' }
+        { id: 1, text: "Sample chef response: this chat is a simulation, not a message to a real chef.", sender: 'chef' }
     ])
     const [chatInput, setChatInput] = useState('')
     const [isTyping, setIsTyping] = useState(false)
@@ -300,7 +300,7 @@ export default function ChefProfileAndBooking() {
             setIsTyping(false)
             setMessages(prev => [...prev, {
                 id: Date.now(),
-                text: "That sounds excellent. I'll check my calendar and we can finalize the menu details shortly! I specialize in customizing the menu to fit your dietary needs.",
+                text: "Sample reply: a real chef would need to confirm availability and menu details.",
                 sender: 'chef'
             }])
         }, 2000)
@@ -337,9 +337,7 @@ export default function ChefProfileAndBooking() {
                             </div>
                             <h1 className="text-3xl sm:text-5xl font-bold text-white drop-shadow-md flex items-center gap-3">
                                 {chef.name}
-                                {chef.verified && (
-                                    <span title="Verified Chef"><ShieldCheck className="w-6 h-6 sm:w-8 sm:h-8 text-blue-400 fill-white mt-1" /></span>
-                                )}
+                                <span className="text-sm font-medium">Sample profile</span>
                             </h1>
                         </div>
                     </div>
@@ -348,6 +346,7 @@ export default function ChefProfileAndBooking() {
 
             {/* Main Content Area */}
             <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+                <p role="status" className="mb-6 rounded-xl border border-border p-4 text-sm text-muted-foreground">Sample profile, ratings and pricing are illustrative; availability and credentials are not confirmed here. Do not proceed with payment for a sample profile.</p>
                 <div className="flex flex-col lg:flex-row gap-8 lg:gap-12 relative">
 
                     {/* Left Column: Details or Booking Form */}
@@ -456,7 +455,7 @@ export default function ChefProfileAndBooking() {
                                     <div className="flex items-center justify-between mb-6">
                                         <h2 className="text-2xl font-serif font-bold flex items-center gap-2">
                                             <Star className="w-6 h-6 fill-yellow-400 text-yellow-400" />
-                                            {chef.rating} <span className="text-muted-foreground text-lg font-normal">({chef.reviews} reviews)</span>
+                                            {chef.rating} <span className="text-muted-foreground text-lg font-normal">({chef.reviews} sample reviews)</span>
                                         </h2>
                                     </div>
                                     <div className="space-y-6">
@@ -611,10 +610,10 @@ export default function ChefProfileAndBooking() {
                                 </div>
                             </div>
 
-                            {/* Payment Options (Deposit & Escrow) */}
+                            {/* Payment Options */}
                             <div className="mb-6 p-4 rounded-2xl bg-muted/40 border border-border space-y-3">
                                 <span className="text-xs font-bold uppercase tracking-wider text-muted-foreground block">
-                                    Payment Schedule (Escrow Protected)
+                                    Payment Schedule
                                 </span>
                                 <div className="space-y-2">
                                     <label className={`flex items-start gap-3 p-3 rounded-xl border cursor-pointer transition-all ${!isDeposit ? 'border-terracotta bg-terracotta/5' : 'border-border bg-card'}`}>
@@ -627,7 +626,7 @@ export default function ChefProfileAndBooking() {
                                         />
                                         <div className="text-xs">
                                             <p className="font-bold text-foreground">Pay in Full Today ({formatPrice(total)})</p>
-                                            <p className="text-muted-foreground">Held securely in platform escrow until after event</p>
+                                            <p className="text-muted-foreground">Review Stripe payment and booking details before proceeding.</p>
                                         </div>
                                     </label>
 
@@ -660,7 +659,7 @@ export default function ChefProfileAndBooking() {
                                     </div>
                                 )}
                                 <div className="flex justify-between items-center text-muted-foreground">
-                                    <span>Service & Escrow Insurance (10%)</span>
+                                    <span>Service fee (10%)</span>
                                     <span className="text-foreground font-semibold">{formatPrice(serviceFee)}</span>
                                 </div>
                                 <div className="pt-4 mt-2 border-t border-border flex justify-between items-center text-xl font-bold">
@@ -684,7 +683,7 @@ export default function ChefProfileAndBooking() {
                                             onClick={() => setIsChatOpen(true)}
                                             className="w-full py-4 border-2 border-border bg-background hover:bg-muted text-foreground font-bold text-lg rounded-2xl transition-all flex items-center justify-center gap-2"
                                         >
-                                            <MessageCircle className="w-5 h-5" /> Message {chef.name.split(' ')[1]}
+                                            <MessageCircle className="w-5 h-5" /> Preview chef chat
                                         </button>
                                     </>
                                 )}
@@ -693,14 +692,14 @@ export default function ChefProfileAndBooking() {
                             {/* Trust signals & Test notice */}
                             <div className="mt-6 flex flex-col gap-3">
                                 <div className="p-3 bg-terracotta/10 border border-terracotta/20 rounded-xl text-xs font-semibold text-terracotta flex items-center gap-2">
-                                    <span>💳 Test Mode: Use card <strong>4242 4242 4242 4242</strong></span>
+                                    <span>Payment mode cannot be verified here. Do not use a real card for a sample profile.</span>
                                 </div>
                                 <div className="flex items-center gap-3 text-sm text-muted-foreground font-medium bg-muted p-3 rounded-xl">
                                     <ShieldCheck className="w-5 h-5 text-green-500 shrink-0" />
-                                    <span>Escrow Protection: Funds released post-event</span>
+                                    <span>Stripe processes payments; no escrow service is provided.</span>
                                 </div>
                                 <div className="flex items-center gap-3 text-sm text-muted-foreground font-medium">
-                                    <Users className="w-5 h-5 shrink-0" /> Over {chef.reviews * 3} guests served
+                                    <Users className="w-5 h-5 shrink-0" /> Sample review data; not a completed-event count
                                 </div>
                             </div>
                         </div>

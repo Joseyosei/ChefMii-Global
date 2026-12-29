@@ -18,10 +18,10 @@ export function FeaturedChefs() {
                 <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-12">
                     <div>
                         <h2 className="text-3xl sm:text-5xl font-serif font-bold text-foreground mb-4">
-                            Search Top Chefs
+                            Explore Sample Chef Profiles
                         </h2>
                         <p className="text-muted-foreground text-lg max-w-2xl">
-                            Discover world-class culinary talent available for private booking. From Michelin-trained experts to local legends.
+                            These example profiles, ratings and prices illustrate the discovery interface; they are not verified reviews, credentials or availability.
                         </p>
                     </div>
                     <Link href="/find-chefs" className="hidden sm:inline-flex items-center gap-2 font-bold text-[#FF5A36] hover:text-[#E84A2A] transition-colors group px-4 py-2 bg-[#FF5A36]/10 rounded-full">

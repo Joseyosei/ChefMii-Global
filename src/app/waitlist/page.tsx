@@ -25,13 +25,13 @@ const ROLES: { id: WaitlistRole; label: string; icon: React.ElementType; color: 
 const ROLE_BENEFITS: Record<WaitlistRole, { title: string; desc: string; icon: React.ElementType; perks: string[] }> = {
     chef: {
         title: 'For Private Chefs',
-        desc: 'Unlock direct access to high-paying client bookings, zero hidden middleman fees, and free promotional video hosting on ChefTV.',
+        desc: 'Express interest in chef profiles, events and culinary video hosting.',
         icon: ChefHat,
-        perks: ['0% platform fee for first 3 months', 'Free verified chef badge', 'Priority listing in search results', 'Instant booking notifications']
+        perks: ['Chef profile concepts', 'Credential review concept', 'Directory listing concept', 'Booking notification concept']
     },
     business: {
         title: 'For Corporate & Businesses',
-        desc: 'Streamline team meals, executive dining, and company event catering with exclusive bulk discounts and custom invoicing.',
+        desc: 'Explore concepts for team meals, executive dining, and company event catering.',
         icon: Building2,
         perks: ['Dedicated corporate concierge', 'Custom corporate meal plans', 'Consolidated monthly invoicing', 'Multi-user team dashboard access']
     },
@@ -39,19 +39,19 @@ const ROLE_BENEFITS: Record<WaitlistRole, { title: string; desc: string; icon: R
         title: 'For Kids & Families',
         desc: 'Gamified cooking challenges, XP rewards, collectible badges, and junior masterclasses designed for bonding and skill building.',
         icon: Baby,
-        perks: ['Early access to Mini Chefs games', 'Free junior apron welcome pack', 'Parent-child co-cooking dashboard', 'Kids holiday camp discounts']
+        perks: ['Early access to Mini Chefs games', 'Junior cooking activities', 'Parent-child co-cooking dashboard', 'Holiday cooking ideas']
     },
     tutor: {
         title: 'For Academy Tutors',
         desc: 'Monetize your culinary expertise by building live cohort courses and on-demand video masterclasses on ChefMii Global Academy.',
         icon: GraduationCap,
-        perks: ['75% revenue share on course sales', 'Production support for lessons', 'Custom student progress tracking', 'Featured tutor spot on homepage']
+        perks: ['Course revenue model concept', 'Production support for lessons', 'Custom student progress tracking', 'Featured tutor spot on homepage']
     },
     client: {
         title: 'For Food Lovers & Clients',
         desc: 'Hire top-rated local and international chefs for intimate home dinners, date nights, weddings, and celebrations.',
         icon: Utensils,
-        perks: ['£50 voucher toward your first booking', 'Access to exclusive Michelin-starred chefs', 'Priority customer support 24/7', 'Invite to ChefMii Global VIP food tasting pop-ups']
+        perks: ['Dining discovery', 'Menu preferences', 'Event planning concepts', 'Product updates']
     }
 }
 
@@ -163,7 +163,7 @@ export default function DedicatedWaitlistPage() {
                             </h1>
 
                             <p className="text-base sm:text-lg text-zinc-300 max-w-2xl mx-auto leading-relaxed">
-                                Reserve your exclusive VIP early spot today. Get £50 first booking credit, 0% chef fees for 3 months, and priority reservations upon launch.
+                                Register your interest in ChefMii Global. Joining does not confirm any booking, credit, discount or launch date.
                             </p>
                         </div>
 
@@ -434,12 +434,12 @@ export default function DedicatedWaitlistPage() {
                 <section className="py-20 bg-card/60 border-t border-border">
                     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                         <div className="text-center max-w-3xl mx-auto mb-16">
-                            <span className="text-xs font-bold text-terracotta uppercase tracking-widest mb-2 block">Verified Roster</span>
+                            <span className="text-xs font-bold text-terracotta uppercase tracking-widest mb-2 block">Sample Roster</span>
                             <h2 className="text-3xl sm:text-5xl font-serif font-bold text-foreground mb-4">
-                                World-Class Chefs Joining ChefMii Global
+                                Example Chef Profiles
                             </h2>
                             <p className="text-muted-foreground text-base sm:text-lg">
-                                Experience Michelin-starred masters and culinary innovators upon launch.
+                                Explore our private dining concept and register your interest.
                             </p>
                         </div>
 

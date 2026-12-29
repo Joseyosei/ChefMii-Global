@@ -47,12 +47,12 @@ export default function TermsOfServicePage() {
 
                         {/* Section 3 */}
                         <section className="space-y-3">
-                            <h2 className="text-xl font-serif font-bold text-foreground">3. Stripe Escrow Payments & Split-Billing</h2>
+                            <h2 className="text-xl font-serif font-bold text-foreground">3. Payment Information & Split-Billing</h2>
                             <ul className="list-disc pl-5 space-y-2">
-                                <li><strong>Escrow Protection:</strong> When a Client books a chef, 100% of the total reservation fee is held securely in Stripe escrow.</li>
-                                <li><strong>Release of Funds:</strong> Funds are automatically released to the Chef&apos;s verified bank account 24 hours after the successful completion of the dining service.</li>
-                                <li><strong>Platform Commission:</strong> ChefMii Global charges a standard platform facilitation fee (5% to 15% depending on membership tier) to support escrow management, customer concierge, and insurance protection.</li>
-                                <li><strong>Split-Billing:</strong> Group dining bills can be split among up to 10 guests via personalized payment links. The booking is confirmed once all guest shares are authorized.</li>
+                                <li><strong>Payment Processing:</strong> ChefMii Global uses Stripe payment-processing infrastructure. Stripe does not provide escrow services or support escrow accounts.</li>
+                                <li><strong>Transfers:</strong> The platform is designed for delayed transfers to chefs after an event. This is not escrow or a guarantee of payout timing.</li>
+                                <li><strong>Platform Commission:</strong> ChefMii Global charges a standard platform facilitation fee (5% to 15% depending on membership tier).</li>
+                                <li><strong>Split-Billing:</strong> Confirm available payment options and the total amount before proceeding with a booking.</li>
                             </ul>
                         </section>
 
@@ -92,7 +92,7 @@ export default function TermsOfServicePage() {
                         <section className="space-y-3">
                             <h2 className="text-xl font-serif font-bold text-foreground">7. Limitation of Liability</h2>
                             <p>
-                                To the maximum extent permitted by applicable law, ChefMii Global shall not be liable for indirect, incidental, or consequential damages resulting from in-person dining services, food consumption, or host property conditions. ChefMii Global maintains platform public liability insurance coverage for qualifying events.
+                                To the maximum extent permitted by applicable law, ChefMii Global shall not be liable for indirect, incidental, or consequential damages resulting from in-person dining services, food consumption, or host property conditions. Please confirm the applicable insurance arrangements before booking.
                             </p>
                         </section>
 

@@ -413,7 +413,7 @@ export default function OrderTrackingPage() {
                                 </div>
                             </div>
 
-                            {/* Itemized Receipt with 100% Escrow Protection */}
+                            {/* Itemized Receipt */}
                             <div className="bg-white dark:bg-stone-900 border border-border/80 rounded-3xl p-6 shadow-sm space-y-4">
                                 <h3 className="font-serif font-bold text-base text-foreground">
                                     Order Summary
@@ -437,15 +437,15 @@ export default function OrderTrackingPage() {
                                         <span>£1.50</span>
                                     </div>
                                     <div className="flex justify-between pt-2 text-sm font-bold text-foreground">
-                                        <span>Total (Escrow Protected)</span>
+                                        <span>Total</span>
                                         <span className="text-terracotta text-base">£60.50</span>
                                     </div>
                                 </div>
 
-                                {/* Escrow Guarantee Badge */}
+                                {/* Payment information */}
                                 <div className="p-3 rounded-2xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-500/20 text-emerald-800 dark:text-emerald-300 text-xs flex items-center gap-2">
                                     <ShieldCheck className="w-5 h-5 text-emerald-600 shrink-0" />
-                                    <span><strong>100% Escrow Protection:</strong> Funds released to the chef only after successful delivery confirmation.</span>
+                                    <span>Stripe payment processing; no escrow or guaranteed release timing.</span>
                                 </div>
 
                                 {/* Driver Tip Selector */}

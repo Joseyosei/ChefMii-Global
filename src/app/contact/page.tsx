@@ -12,20 +12,20 @@ import {
 
 const FAQ_ITEMS = [
     {
-        q: 'How does ChefMii Global Escrow Protection work for clients?',
-        a: 'When you book a chef, 100% of your payment is safely held in Stripe Escrow. Funds are only transferred to the chef 24 hours after your dining experience is complete and you are delighted.',
+        q: 'How are payments handled?',
+        a: 'The booking flow uses Stripe payment processing and is designed for delayed transfers. Stripe does not provide escrow services. Confirm payment details and terms before booking.',
     },
     {
         q: 'What should I do if my event is today and I need urgent assistance?',
-        a: 'For live bookings scheduled within the next 24 hours, call our 24/7 VIP Dining Concierge hotline directly at +44 (0) 20 7946 0912 or select "Urgent Today Event" on the support form.',
+        a: 'Do not rely on this preview form for urgent assistance. Use the confirmed contact details provided with your booking.',
     },
     {
         q: 'How are master chefs vetted before cooking in my home?',
-        a: 'Every chef undergoes a rigorous 7-stage vetting process including background DBS checks, food hygiene certification, blind tasting auditions, and references from Michelin/fine dining establishments.',
+        a: 'The chef application includes profile and credential information. Confirm actual chef credentials and availability before arranging an event.',
     },
     {
         q: 'Can I request bespoke menus for severe dietary allergies?',
-        a: 'Yes! During booking checkout, you can input granular allergy profiles (celiac, shellfish, nut-free, vegan, kosher, halal). Your chef will custom-design your menu accordingly.',
+        a: 'The interface includes a dietary requirements field. Discuss severe allergies and cross-contact directly with the chef; the form cannot guarantee safety.',
     },
 ]
 
@@ -58,13 +58,13 @@ export default function ContactSupportPage() {
                 <section className="max-w-5xl mx-auto px-4 sm:px-6 text-center mb-16 sm:mb-20">
                     <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-terracotta/10 text-terracotta text-xs font-bold mb-6">
                         <Headphones className="w-3.5 h-3.5" />
-                        24/7 Global Dining Concierge
+                        Contact preview
                     </div>
                     <h1 className="text-4xl sm:text-6xl font-serif font-bold text-foreground mb-6 leading-tight">
                         We&apos;re Here to Assist You.
                     </h1>
                     <p className="text-base sm:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-                        Whether you&apos;re planning a bespoke private dinner, have a question about Stripe escrow, or need chef assistance — our team responds in minutes.
+                        Whether you&apos;re planning a bespoke private dinner, have a question about payments, or need chef assistance, use the available contact information. This preview form does not send messages.
                     </p>
                 </section>
 
@@ -75,9 +75,9 @@ export default function ContactSupportPage() {
                             <div className="w-12 h-12 rounded-2xl bg-terracotta/10 text-terracotta flex items-center justify-center">
                                 <Phone className="w-6 h-6" />
                             </div>
-                            <h3 className="font-bold text-lg text-foreground">Emergency Hotline</h3>
-                            <p className="text-xs text-muted-foreground leading-relaxed">Dedicated 24/7 line for active in-progress bookings and live event coordination.</p>
-                            <p className="text-sm font-bold text-terracotta pt-1">+44 (0) 20 7946 0912</p>
+                            <h3 className="font-bold text-lg text-foreground">Urgent assistance</h3>
+                            <p className="text-xs text-muted-foreground leading-relaxed">Use the contact details confirmed with your booking.</p>
+                            <p className="text-sm font-bold text-terracotta pt-1">No emergency hotline is confirmed here.</p>
                         </div>
 
                         <div className="p-8 rounded-3xl bg-white dark:bg-stone-900 border border-border shadow-xs space-y-3">
@@ -110,16 +110,16 @@ export default function ContactSupportPage() {
                         {/* Form */}
                         <div className="lg:col-span-7 bg-white dark:bg-stone-900 border border-border rounded-3xl p-8 sm:p-10 shadow-md">
                             <h2 className="text-2xl font-serif font-bold text-foreground mb-2">Send Concierge Message</h2>
-                            <p className="text-xs text-muted-foreground mb-6">Fill out the details below and a dedicated concierge agent will follow up.</p>
+                            <p className="text-xs text-muted-foreground mb-6">This is a simulated form. Do not enter real personal details; it does not dispatch messages.</p>
 
                             {submittedTicket ? (
                                 <div className="p-8 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 text-center space-y-4 animate-fade-in">
                                     <div className="w-14 h-14 rounded-full bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mx-auto">
                                         <CheckCircle2 className="w-8 h-8" />
                                     </div>
-                                    <h3 className="text-lg font-bold text-foreground">Support Request Dispatched!</h3>
+                                    <h3 className="text-lg font-bold text-foreground">Preview Request Complete</h3>
                                     <p className="text-xs text-muted-foreground max-w-sm mx-auto">
-                                        Your ticket <span className="font-mono font-bold text-emerald-600">{submittedTicket}</span> has been assigned to our Mayfair Concierge Team. Check your email for real-time updates.
+                                        Example ticket <span className="font-mono font-bold text-emerald-600">{submittedTicket}</span> is shown for illustration. No message or email was sent.
                                     </p>
                                     <button
                                         onClick={() => { setSubmittedTicket(null); setMessage(''); setBookingId(''); }}
@@ -139,7 +139,7 @@ export default function ContactSupportPage() {
                                                 className="w-full px-4 py-2.5 rounded-xl border border-border bg-background text-xs font-semibold text-foreground focus:outline-none focus:ring-2 focus:ring-terracotta"
                                             >
                                                 <option value="booking">Private Chef Reservation</option>
-                                                <option value="billing">Stripe Billing & Escrow</option>
+                                                <option value="billing">Stripe Billing</option>
                                                 <option value="chef">Chef Onboarding & Payouts</option>
                                                 <option value="corporate">Corporate Summit & Catering</option>
                                                 <option value="tech">Technical App Issue</option>
@@ -215,7 +215,7 @@ export default function ContactSupportPage() {
                                         className="w-full py-3.5 rounded-xl gradient-brand text-white font-bold text-xs shadow-md hover:opacity-90 transition-all flex items-center justify-center gap-2 disabled:opacity-50"
                                     >
                                         <Send className="w-4 h-4" />
-                                        {submitting ? 'Connecting with Concierge...' : 'Dispatch Message →'}
+                                        {submitting ? 'Creating preview...' : 'Preview Message →'}
                                     </button>
                                 </form>
                             )}
@@ -252,15 +252,15 @@ export default function ContactSupportPage() {
                             </div>
 
                             <div className="p-6 rounded-3xl bg-gradient-to-br from-stone-900 to-black text-white border border-stone-800 space-y-2">
-                                <p className="font-bold text-sm">Need direct WhatsApp support?</p>
-                                <p className="text-xs text-stone-300">Message our on-duty chef coordinator for instant live dining assistance.</p>
+                                <p className="font-bold text-sm">Need urgent assistance?</p>
+                                <p className="text-xs text-stone-300">An urgent messaging channel is not confirmed for this preview. Use contact details agreed with a real service provider.</p>
                                 <a
-                                    href="https://wa.me/442079460912"
+                                    href="/waitlist"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="inline-block mt-2 text-xs font-bold text-emerald-400 hover:text-emerald-300 underline"
                                 >
-                                    Open WhatsApp Concierge →
+                                    Early access waitlist →
                                 </a>
                             </div>
                         </div>

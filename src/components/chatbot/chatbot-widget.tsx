@@ -48,7 +48,7 @@ const CHEF_DATABASE: Record<string, { name: string; cuisine: string; rate: numbe
 
 const QUICK_PROMPTS = [
     { label: '👨‍🍳 Recommend a Chef', prompt: 'Can you recommend a private chef for an upcoming dinner party?' },
-    { label: '🛡️ Escrow & Deposits', prompt: 'How does ChefMii Global payment protection and 20% advance deposit work?' },
+    { label: '🛡️ Payments & Deposits', prompt: 'How do the booking payment options work?' },
     { label: '⭐ Join VIP Waitlist', prompt: 'How do I join the VIP early access waitlist and get priority booking?' },
     { label: '🍝 Italian & French', prompt: 'Who are your top Italian and French private chefs?' },
     { label: '🍣 Japanese Omakase', prompt: 'Tell me about Chef Yuki Tanaka and Chef Kenji Sato.' },
@@ -64,7 +64,7 @@ export function ChatbotWidget() {
             id: 'init-1',
             role: 'assistant',
             content:
-                "Welcome to **ChefMii Global Concierge** 👨‍🍳\n\nI can curate bespoke private dining experiences, recommend verified chefs across 16+ countries, explain our 100% Escrow payment protection, or reserve your spot on our **VIP Early Access Waitlist**.\n\nHow may I assist your culinary plans today?",
+                "Welcome to **ChefMii Global Concierge** 👨‍🍳\n\nI can explain the private dining prototype, sample profiles and payment options, or point you to the **early access waitlist**. I cannot verify live availability or payment protection.\n\nHow may I assist your culinary plans today?",
             timestamp: new Date(),
         },
     ])

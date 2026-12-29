@@ -70,7 +70,7 @@ const CUSTOMER_PLANS = [
       { text: 'Everything in Plus', included: true },
       { text: '10 team member accounts', included: true },
       { text: 'Dedicated account manager', included: true },
-      { text: 'Priority chef booking (guaranteed)', included: true },
+      { text: 'Priority chef booking (subject to availability)', included: true },
       { text: 'Corporate event management', included: true },
       { text: 'Monthly invoice billing', included: true },
       { text: 'Custom branding on bookings', included: true },

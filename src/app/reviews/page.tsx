@@ -102,7 +102,7 @@ export default function ReviewsPage() {
         setModalOpen(false)
         setComment('')
         setDishHighlight('')
-        showToast('⭐ Thank you for your review!', 'success', 'Your verified feedback is now live on ChefMii Global.')
+        showToast('⭐ Thank you for your review!', 'success', 'Your feedback was saved in this browser for this preview.')
     }
 
     const filteredReviews = reviews.filter(r => {
@@ -126,13 +126,13 @@ export default function ReviewsPage() {
                         <div className="space-y-4 text-center lg:text-left max-w-2xl">
                             <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-terracotta/20 text-terracotta border border-terracotta/30 text-xs font-bold uppercase tracking-wider">
                                 <ShieldCheck className="w-4 h-4" />
-                                100% Verified Escrow Dining Receipts
+                                Sample review experience
                             </span>
                             <h1 className="text-3xl sm:text-5xl font-serif font-black tracking-tight leading-tight">
-                                Verified Client & Business Reviews
+                                Reviews Preview
                             </h1>
                             <p className="text-stone-300 text-sm sm:text-base leading-relaxed">
-                                Explore authentic ratings and dining experiences from individual hosts, executive corporations, and wedding organizers who booked our private chefs worldwide.
+                                These example ratings and dining stories illustrate the reviews feature. Feedback entered here is saved locally; bookings and reviewer identities are not verified.
                             </p>
                         </div>
 
@@ -144,18 +144,18 @@ export default function ReviewsPage() {
                                 ))}
                             </div>
                             <div>
-                                <span className="text-4xl font-black font-serif">4.95</span>
-                                <span className="text-stone-400 text-lg font-bold"> / 5.0</span>
+                                <span className="text-4xl font-black font-serif">Demo</span>
+                                <span className="text-stone-400 text-lg font-bold"></span>
                             </div>
                             <p className="text-xs text-stone-300 font-medium">
-                                Based on <strong className="text-white">3,420+ verified dining events</strong> across London, New York, Paris, Tokyo, and Dubai.
+                                Sample and browser-local feedback only; not a platform rating.
                             </p>
                             <button
                                 onClick={() => setModalOpen(true)}
                                 className="w-full py-3 rounded-2xl gradient-brand text-white font-bold text-xs shadow-lg hover:opacity-90 transition-opacity flex items-center justify-center gap-1.5"
                             >
                                 <Plus className="w-4 h-4" />
-                                Write a Verified Review
+                                Write Preview Feedback
                             </button>
                         </div>
                     </div>
@@ -214,11 +214,11 @@ export default function ReviewsPage() {
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 pt-10 space-y-8">
                     <div className="flex items-center justify-between">
                         <p className="text-xs sm:text-sm font-bold text-muted-foreground">
-                            Showing <strong className="text-foreground">{filteredReviews.length}</strong> verified reviews
+                            Showing <strong className="text-foreground">{filteredReviews.length}</strong> review entries
                         </p>
                         <span className="text-xs font-semibold text-emerald-600 dark:text-emerald-400 flex items-center gap-1">
                             <CheckCircle2 className="w-3.5 h-3.5" />
-                            All verified with Stripe Escrow booking confirmations
+                            Illustrative or browser-local; not verified
                         </span>
                     </div>
 
@@ -246,7 +246,7 @@ export default function ReviewsPage() {
 
                                         <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 text-[10px] font-bold shrink-0">
                                             <CheckCircle2 className="w-3 h-3" />
-                                            Verified Diner
+                                            {INITIAL_REVIEWS.some(sample => sample.id === rev.id) ? 'Sample review' : 'Local feedback'}
                                         </span>
                                     </div>
 
@@ -325,7 +325,7 @@ export default function ReviewsPage() {
                             <div className="flex items-center gap-2.5">
                                 <Star className="w-6 h-6 text-amber-500 fill-amber-500" />
                                 <div>
-                                    <h3 className="text-lg font-bold font-serif">Leave a Verified Chef Review</h3>
+                                    <h3 className="text-lg font-bold font-serif">Leave Preview Feedback</h3>
                                     <p className="text-xs text-muted-foreground">Share your dining or event experience with the community</p>
                                 </div>
                             </div>
@@ -456,7 +456,7 @@ export default function ReviewsPage() {
                                     type="submit"
                                     className="px-6 py-2.5 rounded-xl gradient-brand text-white font-bold text-xs shadow-md hover:opacity-90 transition-opacity"
                                 >
-                                    Submit Verified Review →
+                                    Save Preview Feedback →
                                 </button>
                             </div>
                         </form>

@@ -87,7 +87,7 @@ const KIDS_CLASSES = [
 const BADGES = [
     { name: 'Pizza & Bento Virtuoso', emoji: '🍕', level: 'Unlocked', desc: 'Crafted custom gourmet pizza in the interactive studio' },
     { name: 'Pasta Prodigy', emoji: '🍝', level: 'Unlocked', desc: 'Completed first homemade tagliatelle session' },
-    { name: 'Knife Safety Guard', emoji: '🛡️', level: 'Unlocked', desc: 'Passed certified claw grip safety assessment' },
+    { name: 'Knife Safety Guard', emoji: '🛡️', level: 'Unlocked', desc: 'Illustrative cooking-safety activity' },
     { name: 'Flavour Explorer', emoji: '🌍', level: 'In Progress (3/5)', desc: 'Cooked dishes from 5 different continents' },
 ]
 
@@ -153,7 +153,7 @@ export default function KidsZonePage() {
                                 Little Chefs, Big Flavours! 🍕✨
                             </h1>
                             <p className="text-white/90 text-sm sm:text-base max-w-xl">
-                                Fun, safe, child-friendly live cooking workshops and self-paced culinary masterclasses taught by certified background-checked private chefs.
+                                Explore sample junior cooking activities and self-paced learning concepts with adult supervision.
                             </p>
                         </div>
 
@@ -214,7 +214,7 @@ export default function KidsZonePage() {
                                     Upcoming Junior Cooking Workshops
                                 </h2>
                                 <p className="text-xs sm:text-sm text-muted-foreground">
-                                    100% DBS-verified child-friendly chefs with guided live instruction and ingredient kits
+                                    Preview of junior cooking activities and ingredient-kit concepts
                                 </p>
                             </div>
 
@@ -468,14 +468,14 @@ export default function KidsZonePage() {
                         </div>
                     )}
 
-                    {/* Safety Guarantee Box */}
+                    {/* Safety Information */}
                     <div className="bg-emerald-900/90 text-white rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
                         <div className="flex items-center gap-4">
                             <ShieldCheck className="w-12 h-12 text-emerald-300 shrink-0" />
                             <div>
-                                <h3 className="text-lg font-bold">100% Child Safety & Background Checks</h3>
+                                <h3 className="text-lg font-bold">Child Safety Information</h3>
                                 <p className="text-xs text-emerald-100/80">
-                                    Every junior chef instructor is DBS-checked, certified in pediatric first aid, and vetted for allergy-safe cooking environments.
+                                    Sample instructors and activities do not establish background checks, first-aid credentials or allergy safety. A parent or guardian should verify these details with a real provider.
                                 </p>
                             </div>
                         </div>
@@ -483,7 +483,7 @@ export default function KidsZonePage() {
                             href="/find-chefs"
                             className="px-5 py-2.5 bg-white text-emerald-950 font-bold text-xs rounded-full hover:bg-emerald-50 transition-all shrink-0"
                         >
-                            Browse Certified Chefs →
+                            Explore Chef Profiles →
                         </Link>
                     </div>
                 </div>

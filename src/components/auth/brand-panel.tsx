@@ -29,8 +29,8 @@ export function BrandPanel() {
                 </p>
                 <div className="mt-10 space-y-3">
                     {[
-                        ['Vetted & verified chefs', 'Every chef passes a three-stage check.'],
-                        ['Escrow protection', 'Funds are held safely until after your event.'],
+                        ['Chef discovery', 'Explore profiles and the onboarding concept.'],
+                        ['Payment information', 'Booking payment options use Stripe payment processing.'],
                         ['Global reach', 'Master chefs across 16 cuisines worldwide.'],
                     ].map(([title, desc]) => (
                         <div key={title} className="flex items-start gap-3">

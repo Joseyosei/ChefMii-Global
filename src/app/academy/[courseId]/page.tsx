@@ -119,7 +119,7 @@ export default function CourseDetailPage() {
                                     </div>
                                     <div className="flex items-center gap-1.5 font-medium">
                                         <Award className="w-4 h-4" />
-                                        Certified
+                                        Sample Course
                                     </div>
                                 </div>
                             </div>
@@ -274,7 +274,7 @@ export default function CourseDetailPage() {
 
                                     <div className="mt-8 pt-8 border-t border-border flex items-center justify-center gap-4 text-xs font-bold text-muted-foreground uppercase tracking-widest">
                                         <ShieldCheck className="w-4 h-4" />
-                                        30-Day Money-Back Guarantee
+                                        Review course purchase details
                                     </div>
                                 </div>
                             </div>

@@ -97,8 +97,8 @@ export default function AcademyPage() {
                     <div className="container mx-auto px-4">
                         <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
                             {[
-                                { icon: ChefHat, title: 'Learn from Elite Chefs', desc: 'Direct access to Michelin-starred mentors and private celebrity chefs.' },
-                                { icon: GraduationCap, title: 'Professional Certification', desc: 'Industry-recognized digital credentials upon course completion.' },
+                                { icon: ChefHat, title: 'Learn from Elite Chefs', desc: 'Explore the example instructor and course profiles.' },
+                                { icon: GraduationCap, title: 'Course Completion Preview', desc: 'Explore the example completion certificate; accreditation is not established.' },
                                 { icon: PlayCircle, title: 'Project-Based Learning', desc: 'Build your portfolio with real culinary projects and peer feedback.' },
                             ].map((feature, i) => (
                                 <div key={i} className="flex flex-col items-center text-center">
@@ -123,7 +123,7 @@ export default function AcademyPage() {
                             <Trophy className="w-16 h-16 mx-auto mb-8 animate-bounce opacity-80" />
                             <h2 className="text-4xl lg:text-6xl font-serif font-black mb-6">Start Your Culinary Journey</h2>
                             <p className="text-lg lg:text-xl text-white/80 max-w-xl mx-auto mb-10">
-                                Join 50,000+ students learning from the world&apos;s best. First lesson is always on us.
+                                Explore the course preview and sample lessons.
                             </p>
                             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                                 <Button variant="secondary" className="!bg-white !text-[#171717] hover:!bg-zinc-100 h-14 px-10 rounded-2xl font-black text-lg shadow-lg">

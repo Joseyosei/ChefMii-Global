@@ -17,7 +17,7 @@ export default function PrivacyPolicyPage() {
                     <div className="border-b border-border pb-8 mb-10">
                         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 text-xs font-bold mb-4">
                             <ShieldCheck className="w-4 h-4" />
-                            GDPR & CCPA Compliant
+                            Privacy information
                         </div>
                         <h1 className="text-3xl sm:text-5xl font-serif font-bold text-foreground mb-3">
                             Privacy Policy
@@ -34,7 +34,7 @@ export default function PrivacyPolicyPage() {
                             Our Privacy Commitment
                         </h2>
                         <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
-                            At ChefMii Global (&ldquo;ChefMii Global&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;), we take your personal privacy seriously. We never sell your personal data. We only collect the information necessary to match you with private chefs, guarantee safe escrow transactions, and ensure dietary safety.
+                            At ChefMii Global (&ldquo;ChefMii Global&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;), we take your personal privacy seriously. We never sell your personal data. We only collect the information necessary to match you with private chefs, support payment processing and communicate dietary preferences.
                         </p>
                     </div>
 
@@ -59,9 +59,9 @@ export default function PrivacyPolicyPage() {
                             <p>We use the information we collect to:</p>
                             <ul className="list-disc pl-5 space-y-2">
                                 <li>Facilitate private chef reservations, corporate catering, and ChefTV interactions.</li>
-                                <li>Execute automated Stripe Escrow billing, deposit guarantees, and instant chef bank transfers.</li>
+                                <li>Support Stripe payment processing and chef transfers.</li>
                                 <li>Communicate booking confirmations, live GPS chef arrival alerts, and customer support responses.</li>
-                                <li>Ensure kitchen hygiene, food allergy safety, and insurance protection during events.</li>
+                                <li>Communicate dietary, hygiene and event information.</li>
                                 <li>Comply with UK, EU, and global legal, tax, and anti-money laundering (AML) requirements.</li>
                             </ul>
                         </section>

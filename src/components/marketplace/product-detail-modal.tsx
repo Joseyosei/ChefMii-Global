@@ -112,7 +112,7 @@ export function ProductDetailModal({ product, isOpen, onClose }: ProductDetailMo
                         <div className="grid grid-cols-2 gap-4 mb-10 p-4 bg-muted/50 rounded-2xl border border-border/50">
                             <div className="flex items-center gap-2 text-[11px] font-bold text-muted-foreground uppercase">
                                 <ShieldCheck className="w-4 h-4 text-terracotta" />
-                                Quality Guaranteed
+                                Product information
                             </div>
                             <div className="flex items-center gap-2 text-[11px] font-bold text-muted-foreground uppercase">
                                 <Leaf className="w-4 h-4 text-green-500" />

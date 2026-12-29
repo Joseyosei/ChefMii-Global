@@ -338,7 +338,7 @@ function SettingsView() {
                             </span>
                         </div>
                         <p className="text-xs text-muted-foreground leading-relaxed">
-                            Used for instant multi-chef bookings, summit banquets, and automated escrow deposits.
+                            Used for instant multi-chef bookings, summit banquets, and deposit workflows.
                         </p>
 
                         <div className="mt-4 space-y-2">
@@ -644,7 +644,7 @@ function BusinessReviewsView() {
                     </p>
                 </div>
                 <div className="bg-card border border-border rounded-2xl p-5 space-y-3">
-                    <span className="text-xs font-bold text-blue-600 uppercase">VAT & Escrow Verified</span>
+                    <span className="text-xs font-bold text-blue-600 uppercase">Payment information</span>
                     <h3 className="font-bold text-base text-foreground">Official Corporate Endorsements</h3>
                     <p className="text-xs text-muted-foreground leading-relaxed">
                         Reviews submitted from this corporate dashboard receive the verified &ldquo;Corporate Event Organizer&rdquo; badge on the ChefMii public platform.

@@ -9,7 +9,7 @@ import { BrandLogo } from '@/components/layout/logo'
 const footerLinks = {
     'Explore': [
         { href: '/find-chefs', label: 'Find a Chef' },
-        { href: '/reviews', label: 'Verified Reviews ⭐' },
+        { href: '/reviews', label: 'Reviews Preview' },
         { href: '/marketplace', label: 'Marketplace' },
         { href: '/packages', label: 'Event Packages' },
         { href: '/academy', label: 'Chef Academy' },
@@ -34,7 +34,7 @@ export function Footer() {
 
     const handleSubscribe = () => {
         if (email.trim()) {
-            alert(`Thanks! You've subscribed with ${email}`)
+            alert('Newsletter preview only. No subscription was sent.')
             setEmail('')
         }
     }
@@ -52,7 +52,7 @@ export function Footer() {
                             <BrandLogo size="lg" />
                         </div>
                         <p className="text-zinc-400 text-sm leading-relaxed mb-8 max-w-sm">
-                            The world&apos;s premier platform for private dining. We connect you with world-class chefs for unforgettable culinary experiences, from intimate dinners to grand banquets.
+                            Explore private dining and the ChefMii Global platform concept, from intimate dinners to celebrations.
                         </p>
                         <div className="flex items-center gap-4">
                             {[Facebook, Instagram, Twitter, Linkedin].map((Icon, i) => (
@@ -97,7 +97,7 @@ export function Footer() {
                             type="email"
                             value={email}
                             onChange={(e) => setEmail(e.target.value)}
-                            placeholder="Subscribe to our newsletter..."
+                            placeholder="Newsletter preview (not sent)"
                             className="flex-1 bg-transparent px-4 py-2 text-sm text-white placeholder:text-zinc-500 focus:outline-none min-w-0"
                         />
                         <button
@@ -105,7 +105,7 @@ export function Footer() {
                             className="w-full sm:w-auto bg-[#FF5A36] text-white p-2 sm:px-6 sm:py-2 rounded-xl text-sm font-semibold hover:bg-[#E84A2A] transition-colors flex items-center justify-center gap-2"
                         >
                             <Send className="w-4 h-4 sm:hidden" />
-                            <span className="hidden sm:inline">Subscribe</span>
+                            <span className="hidden sm:inline">Preview</span>
                         </button>
                     </div>
 

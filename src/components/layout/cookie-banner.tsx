@@ -67,7 +67,7 @@ export function CookieBanner() {
                                 </span>
                             </h3>
                             <p className="text-xs text-muted-foreground leading-relaxed mt-1">
-                                We use cookies to elevate your private dining experience, personalize chef recommendations, and ensure secure escrow transactions.
+                                We use cookies to elevate your private dining experience, personalize chef recommendations, and support payment processing.
                             </p>
                         </div>
                     </div>
@@ -139,7 +139,7 @@ export function CookieBanner() {
                                         </span>
                                     </div>
                                     <p className="text-[11px] text-muted-foreground leading-tight">
-                                        Session authentication, Stripe escrow checkout, security CSRF protection.
+                                        Session authentication, Stripe checkout, security CSRF protection.
                                     </p>
                                 </div>
                                 <input type="checkbox" checked disabled className="w-4 h-4 rounded text-terracotta opacity-60 cursor-not-allowed" />
