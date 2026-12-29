@@ -25,7 +25,7 @@ const COOKIE_TABLE = [
         name: '__stripe_mid / __stripe_sid',
         provider: 'Stripe Payments Inc.',
         category: 'Strictly Essential',
-        purpose: 'Fraud prevention, escrow account security, and payment tokenization.',
+        purpose: 'Fraud prevention, payment account security, and payment tokenization.',
         expiry: '1 Year / 30 Mins',
     },
     {
@@ -118,7 +118,7 @@ export default function CookiePolicyPage() {
                             <div className="p-4 rounded-2xl bg-muted/40 border border-border flex items-center justify-between">
                                 <div>
                                     <p className="text-xs font-bold text-foreground">Strictly Essential</p>
-                                    <p className="text-[11px] text-muted-foreground">Security, login, escrow billing</p>
+                                    <p className="text-[11px] text-muted-foreground">Security, login, payment processing</p>
                                 </div>
                                 <span className="text-[10px] font-bold text-emerald-600 bg-emerald-500/10 px-2 py-0.5 rounded-full">
                                     Always On

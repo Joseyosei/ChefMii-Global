@@ -93,7 +93,7 @@ export default function LearnPage() {
         setQuizPassed(passed)
         setQuizSubmitted(true)
         if (passed) {
-            showToast('🎉 Masterclass Exam Passed with Distinction!', 'success', 'Your verified Certificate of Culinary Artistry is ready.')
+            showToast('🎉 Masterclass Exam Passed with Distinction!', 'success', 'Your example completion certificate is ready in the preview.')
         } else {
             showToast('Score below 75%', 'error', 'Please review the lesson modules and retake the test.')
         }
@@ -257,7 +257,7 @@ export default function LearnPage() {
                                 <Award className="w-6 h-6 text-amber-500" />
                                 <div>
                                     <h3 className="text-lg font-bold font-serif">ChefMii Academy Masterclass Certificate</h3>
-                                    <p className="text-xs text-muted-foreground">Certified Culinary Completion & Verification</p>
+                                    <p className="text-xs text-muted-foreground">Sample Course Completion</p>
                                 </div>
                             </div>
                             <button
@@ -275,7 +275,7 @@ export default function LearnPage() {
                                     <Sparkles className="w-5 h-5 text-terracotta shrink-0 mt-0.5" />
                                     <div>
                                         <p className="text-xs font-bold text-foreground">Pass the Final Mastery Exam to Unlock Your Certificate</p>
-                                        <p className="text-[11px] text-muted-foreground mt-0.5">Score 75% or higher to earn your accredited digital certificate stamped by {courseData.instructor}.</p>
+                                        <p className="text-[11px] text-muted-foreground mt-0.5">Score 75% or higher to preview a sample completion certificate from {courseData.instructor}.</p>
                                     </div>
                                 </div>
 

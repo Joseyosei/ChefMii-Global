@@ -58,8 +58,8 @@ const CUISINES = [
 
 const PROMO_BANNERS = [
     {
-        title: 'Michelin-Grade Dinners Delivered',
-        subtitle: 'Prepared hot by verified private chefs in your area',
+        title: 'Explore Sample Dining Menus',
+        subtitle: 'Illustrative meals, prices and chef information for the ordering preview.',
         cta: 'Order Now',
         code: 'CHEFMII20',
         badge: '£10 OFF First Order',
@@ -674,7 +674,7 @@ export default function OrderPage() {
                                     Order Fresh Organic Ingredients
                                 </h2>
                                 <p className="text-emerald-200/80 text-xs sm:text-sm">
-                                    Direct harvest from certified local farmers and regenerative growers
+                                    Explore sample farmer and produce listings
                                 </p>
                             </div>
                             <Link

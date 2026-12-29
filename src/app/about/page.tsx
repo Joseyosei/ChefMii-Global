@@ -11,13 +11,13 @@ import {
 const PILLARS = [
     {
         icon: Award,
-        title: 'Rigorous 7-Stage Chef Vetting',
-        desc: 'Only the top 3% of applicants are verified. Every chef undergoes background checks, knife-skills tasting auditions, and Michelin kitchen hygiene certification.',
+        title: 'Chef Onboarding',
+        desc: 'Our onboarding flow includes profile and credential information. Sample profiles do not establish that a real chef has been verified.',
     },
     {
         icon: ShieldCheck,
-        title: '100% Escrow Guarantee',
-        desc: 'Your payment is safely locked in automated Stripe escrow until your dinner is completed, kitchen spotless, and you are 100% delighted.',
+        title: 'Payment Information',
+        desc: 'The booking interface uses Stripe for payment processing. Stripe does not provide escrow services or escrow accounts.',
     },
     {
         icon: Globe,
@@ -26,16 +26,16 @@ const PILLARS = [
     },
     {
         icon: Utensils,
-        title: 'Zero Cleanup Guarantee',
-        desc: 'Chefs arrive with fresh ingredients, cook table-side, plate restaurant-grade dishes, and leave your kitchen gleaming and spotless.',
+        title: 'Discuss Event Details',
+        desc: 'Confirm ingredients, service and cleanup arrangements with the chef before agreeing to an event.',
     },
 ]
 
 const STATS = [
-    { number: '16+', label: 'Global Culinary Cuisines' },
-    { number: '99.4%', label: 'Five-Star Reviews' },
-    { number: '£100%', label: 'Escrow Protection Guarantee' },
-    { number: '5,000+', label: 'Bespoke Dinners Hosted' },
+    { number: 'Discover', label: 'Chef profiles' },
+    { number: 'Plan', label: 'Dining occasions' },
+    { number: 'Explore', label: 'Culinary media' },
+    { number: 'Join', label: 'Early access' },
 ]
 
 const VALUES = [
@@ -45,11 +45,11 @@ const VALUES = [
     },
     {
         title: 'Fair Compensation for Chefs',
-        desc: 'Traditional restaurants take massive margins. ChefMii Global ensures chefs keep up to 90% of their earnings with direct instant Stripe payouts.',
+        desc: 'Our goal is to give chefs more control over their work and make fees and payout information clear.',
     },
     {
         title: 'Hyperlocal & Sustainable',
-        desc: 'We partner directly with organic UK and global farm cooperatives to cut food miles and eliminate kitchen waste.',
+        desc: 'We aim to support local sourcing and reduce kitchen waste.',
     },
 ]
 
@@ -65,7 +65,7 @@ export default function AboutPage() {
                         The ChefMii Global Story & Mission
                     </div>
                     <h1 className="text-4xl sm:text-6xl font-serif font-bold text-foreground leading-[1.15] mb-6 max-w-4xl mx-auto">
-                        Democratizing Michelin-Grade Culinary Artistry Worldwide.
+                        Bringing Private Dining Closer to Home.
                     </h1>
                     <p className="text-base sm:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed mb-8">
                         ChefMii Global was founded on a simple belief: the world’s most memorable dining experiences shouldn’t require waiting months for a restaurant table. They belong in the intimacy of your home.
@@ -108,7 +108,7 @@ export default function AboutPage() {
                                 Great chefs spend decades honing their technique in high-pressure Michelin kitchens, only to be disconnected from the guests eating their food. Meanwhile, diners endure overcrowded dining rooms, rushed seatings, and rigid menus.
                             </p>
                             <p className="text-sm sm:text-base text-stone-300 leading-relaxed">
-                                ChefMii Global bridges this divide with an ultra-secure, escrow-protected booking platform that gives talented private chefs full entrepreneurial independence while giving hosts an unforgettable dining experience where every dish tells a story.
+                                ChefMii Global is developing a platform to help independent private chefs showcase their work and hosts explore dining experiences. The prototype includes sample profiles, reviews and other illustrative content.
                             </p>
                             <div className="pt-4 flex items-center gap-4">
                                 <div className="w-12 h-12 rounded-full gradient-brand flex items-center justify-center font-bold text-lg text-white">
@@ -116,7 +116,7 @@ export default function AboutPage() {
                                 </div>
                                 <div>
                                     <p className="font-bold text-sm text-white">The ChefMii Global Founding Team</p>
-                                    <p className="text-xs text-stone-400">London • New York • Dubai • Tokyo</p>
+                                    <p className="text-xs text-stone-400">Early product development</p>
                                 </div>
                             </div>
                         </div>
@@ -127,7 +127,7 @@ export default function AboutPage() {
                 <section className="max-w-6xl mx-auto px-4 sm:px-6 mb-24">
                     <div className="text-center max-w-2xl mx-auto mb-12">
                         <h2 className="text-3xl sm:text-4xl font-serif font-bold text-foreground mb-3">Our Core Standards</h2>
-                        <p className="text-sm text-muted-foreground">Every reservation on ChefMii Global is backed by uncompromising quality and financial safety.</p>
+                        <p className="text-sm text-muted-foreground">These are product design goals, not verified service or payment guarantees.</p>
                     </div>
 
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -166,7 +166,7 @@ export default function AboutPage() {
                     <div className="p-10 sm:p-14 rounded-3xl gradient-brand text-white shadow-2xl space-y-6">
                         <h2 className="text-3xl sm:text-4xl font-serif font-bold">Ready to Experience ChefMii Global?</h2>
                         <p className="text-white/90 text-sm sm:text-base max-w-xl mx-auto">
-                            Book a verified private chef for your next dinner party, anniversary, or corporate event today.
+                            Explore the concept for dinner parties, anniversaries or corporate events, or express interest via the waitlist.
                         </p>
                         <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
                             <Link

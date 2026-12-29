@@ -28,7 +28,7 @@ const ROLES: JobRole[] = [
         location: 'London / Remote',
         type: 'Full-Time',
         experience: '5+ years',
-        desc: 'Lead the architecture of our Next.js web application, real-time WebSocket messaging, and Stripe Connect escrow infrastructure.',
+        desc: 'Lead the architecture of our Next.js web application, real-time WebSocket messaging, and Stripe Connect integration.',
         tags: ['Next.js', 'TypeScript', 'Stripe Connect', 'Firebase'],
     },
     {
@@ -38,7 +38,7 @@ const ROLES: JobRole[] = [
         location: 'London (Mayfair)',
         type: 'Full-Time',
         experience: '7+ years',
-        desc: 'Direct the 7-stage vetting process for international master chefs, establish kitchen hygiene benchmarks, and scale chef onboarding.',
+        desc: 'Develop the chef onboarding process for international master chefs, establish kitchen hygiene benchmarks, and scale chef onboarding.',
         tags: ['Michelin Standards', 'Culinary Operations', 'Chef Relations'],
     },
     {

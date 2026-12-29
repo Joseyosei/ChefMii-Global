@@ -188,17 +188,17 @@ function UserReviewsView() {
             
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div className="bg-card border border-border rounded-2xl p-5 space-y-3">
-                    <span className="text-xs font-bold text-terracotta uppercase">100% Escrow Feedback</span>
+                    <span className="text-xs font-bold text-terracotta uppercase">Review preview</span>
                     <h3 className="font-bold text-base text-foreground">Why Review Your Chef?</h3>
                     <p className="text-xs text-muted-foreground leading-relaxed">
-                        Reviews help our Michelin-trained private chefs build their global reputation, unlock higher booking tiers, and maintain our strict 7-stage quality vetting standards.
+                        The preview illustrates feedback and rating tools; sample reviews do not establish verified customer experiences.
                     </p>
                 </div>
                 <div className="bg-card border border-border rounded-2xl p-5 space-y-3">
                     <span className="text-xs font-bold text-emerald-600 uppercase">Earn Loyalty Credits</span>
                     <h3 className="font-bold text-base text-foreground">Get £25 Off Your Next Feast</h3>
                     <p className="text-xs text-muted-foreground leading-relaxed">
-                        Every verified review submitted with a dining photo credits your account with £25 toward your next private chef booking or marketplace order.
+                        The feedback preview does not verify bookings or award credits.
                     </p>
                 </div>
             </div>

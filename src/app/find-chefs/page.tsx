@@ -10,9 +10,11 @@ import { Navbar } from '@/components/layout/navbar'
 import { Footer } from '@/components/layout/footer'
 import { ChatbotWidget } from '@/components/chatbot/chatbot-widget'
 import { Search, Star, MapPin, SlidersHorizontal, X, Loader2 } from 'lucide-react'
-import { CUISINES } from '@/lib/chefs/seed-catalogue'
+import { CUISINES, SEED_CHEFS } from '@/lib/chefs/seed-catalogue'
 import { fetchDirectory, seedCards, type DirectoryCard } from '@/lib/chefs/directory-client'
 
+
+const SAMPLE_IDS = new Set(SEED_CHEFS.map(chef => chef.id))
 
 function FindChefsContent() {
     const searchParams = useSearchParams()
@@ -32,14 +34,18 @@ function FindChefsContent() {
     // immediately, then replaced with real verified chefs from /api/chefs.
     const [chefs, setChefs] = useState<DirectoryCard[]>(() => seedCards())
     const [loadingChefs, setLoadingChefs] = useState(true)
+    const [isFallback, setIsFallback] = useState(true)
 
     useEffect(() => {
         const controller = new AbortController()
 
         fetchDirectory(controller.signal)
-            .then(({ chefs: live }) => {
+            .then(({ chefs: live, isFallback: fallback }) => {
                 // An aborted fetch resolves to an empty list; keep what we have.
-                if (live.length > 0) setChefs(live)
+                if (live.length > 0) {
+                    setChefs(live)
+                    setIsFallback(fallback)
+                }
             })
             .finally(() => setLoadingChefs(false))
 
@@ -76,7 +82,7 @@ function FindChefsContent() {
             <div className="gradient-brand pt-28 pb-10 sm:pt-32 sm:pb-16">
                 <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
                     <h1 className="text-3xl sm:text-5xl font-serif font-bold text-white mb-3 sm:mb-4">Find Your Perfect Chef</h1>
-                    <p className="text-white/80 mb-6 sm:mb-8 text-sm sm:text-lg">Browse verified master chefs across 16 countries worldwide</p>
+                    <p className="text-white/80 mb-6 sm:mb-8 text-sm sm:text-lg">Explore chef profiles by cuisine and location</p>
                     <div className="flex bg-white rounded-2xl overflow-hidden shadow-xl border border-white/20">
                         <div className="flex items-center flex-1 px-4">
                             <Search className="w-5 h-5 text-muted-foreground shrink-0 mr-3" />
@@ -128,7 +134,7 @@ function FindChefsContent() {
                 <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mb-6">
                     <p className="text-sm font-medium text-muted-foreground flex items-center gap-2">
                         {loadingChefs && <Loader2 className="w-3.5 h-3.5 animate-spin text-terracotta" />}
-                        Showing <span className="font-bold text-foreground">{filtered.length}</span> verified master chefs
+                        Showing <span className="font-bold text-foreground">{filtered.length}</span> {isFallback ? 'sample profiles' : 'chef profiles'}
                     </p>
                     <div className="flex items-center gap-3 w-full sm:w-auto">
                         <button
@@ -149,6 +155,10 @@ function FindChefsContent() {
                         </select>
                     </div>
                 </div>
+
+                {(isFallback || chefs.some(chef => SAMPLE_IDS.has(chef.id))) && (
+                    <p role="status" className="mb-6 rounded-xl border border-border p-4 text-sm text-muted-foreground">Sample profiles are marked. Their ratings, prices and credentials are illustrative and do not confirm real chef availability.</p>
+                )}
 
                 {/* Filter drawer */}
                 {filtersOpen && (
@@ -211,9 +221,9 @@ function FindChefsContent() {
                                         className="object-cover group-hover:scale-105 transition-transform duration-500"
                                     />
                                     <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/10" />
-                                    {chef.badge && (
+                                    {(chef.badge || isFallback || SAMPLE_IDS.has(chef.id)) && (
                                         <div className="absolute top-3 left-3 bg-black/70 backdrop-blur-md text-white text-[10px] font-bold px-2.5 py-1 rounded-full border border-white/10">
-                                            {chef.badge}
+                                            {isFallback || SAMPLE_IDS.has(chef.id) ? 'Sample profile' : chef.badge}
                                         </div>
                                     )}
                                     <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-white text-xs font-semibold">

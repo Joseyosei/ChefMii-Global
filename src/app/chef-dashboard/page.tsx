@@ -494,7 +494,7 @@ function SettingsView() {
             {/* Header */}
             <div>
                 <h2 className="text-xl font-bold text-foreground">Stripe & Bank Payout Settings</h2>
-                <p className="text-xs text-muted-foreground mt-1">Manage your connected Stripe account, direct bank account, escrow payouts, and tax receipts.</p>
+                <p className="text-xs text-muted-foreground mt-1">Manage your connected Stripe account, direct bank account, payouts, and tax receipts.</p>
             </div>
 
             {/* Notification toasts */}
@@ -527,7 +527,7 @@ function SettingsView() {
                             </span>
                         </div>
                         <p className="text-xs text-muted-foreground leading-relaxed">
-                            Connected to ChefMii Global Live Marketplace. Client payments are protected in escrow and released directly to your Stripe account upon event completion.
+                            Stripe Connect payment information. Transfers may be delayed; no escrow protection or payout timing is guaranteed.
                         </p>
                         
                         <div className="mt-4 p-3 bg-muted/50 rounded-xl space-y-1.5 border border-border/50 text-xs">
@@ -540,8 +540,8 @@ function SettingsView() {
                                 <span className="text-foreground font-semibold">10% (Included)</span>
                             </div>
                             <div className="flex justify-between text-muted-foreground">
-                                <span>Escrow Protection</span>
-                                <span className="text-emerald-600 dark:text-emerald-400 font-semibold">100% Guaranteed</span>
+                                <span>Payment provider</span>
+                                <span className="text-emerald-600 dark:text-emerald-400 font-semibold">Stripe</span>
                             </div>
                         </div>
                     </div>
@@ -621,13 +621,13 @@ function SettingsView() {
                 </div>
             </div>
 
-            {/* 3. Escrow Balance & Instant Payout Card */}
+            {/* 3. Balance & Payout Card */}
             <div className="bg-card border border-border rounded-2xl p-6 shadow-xs flex flex-col md:flex-row items-center justify-between gap-6">
                 <div className="space-y-1 text-center md:text-left">
                     <p className="text-xs font-bold text-muted-foreground uppercase">Available Cleared Balance (Ready for Transfer)</p>
                     <p className="text-3xl font-serif font-bold text-foreground">£{availableBalance.toLocaleString()}.00</p>
                     <p className="text-[11px] text-muted-foreground">
-                        + £3,450.00 held safely in escrow for upcoming confirmed bookings.
+                        Illustrative balance; check actual Stripe account records for available funds.
                     </p>
                 </div>
                 <button

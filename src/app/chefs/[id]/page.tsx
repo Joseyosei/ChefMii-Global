@@ -468,7 +468,7 @@ export default function ChefProfilePage() {
                     <div className="absolute top-4 right-4 flex items-center gap-2 z-10">
                         <span className="px-3.5 py-1.5 bg-black/60 backdrop-blur-md text-emerald-400 border border-emerald-500/30 rounded-full text-xs font-bold flex items-center gap-1.5 shadow-lg">
                             <ShieldCheck className="w-3.5 h-3.5" />
-                            100% DBS & Health Vetted
+                            Sample Chef Profile
                         </span>
                     </div>
                 </div>
@@ -482,7 +482,7 @@ export default function ChefProfilePage() {
                                 <div className="flex items-center gap-1">
                                     <Star className="w-4 h-4 text-amber-400 fill-amber-400" />
                                     <span className="font-black text-foreground">{chef.rating}</span>
-                                    <span className="text-muted-foreground font-medium">({chef.reviews} verified reviews)</span>
+                                    <span className="text-muted-foreground font-medium">({chef.reviews} sample review count)</span>
                                 </div>
                                 <div className="flex items-center gap-1 text-muted-foreground font-semibold">
                                     <MapPin className="w-4 h-4 text-terracotta" />{chef.location}
@@ -575,7 +575,7 @@ export default function ChefProfilePage() {
                             {/* Reviews */}
                             <section className="bg-card border border-border rounded-3xl p-6 sm:p-8 space-y-4 shadow-xs">
                                 <div className="flex items-center justify-between">
-                                    <h2 className="text-xl font-serif font-bold text-foreground">Verified Client Reviews</h2>
+                                    <h2 className="text-xl font-serif font-bold text-foreground">Example Reviews</h2>
                                     <Link href="/reviews" className="text-xs font-bold text-terracotta hover:underline">
                                         View All Reviews →
                                     </Link>
@@ -617,8 +617,8 @@ export default function ChefProfilePage() {
                                         <span className="font-bold text-foreground text-right">{chef.availability}</span>
                                     </div>
                                     <div className="flex justify-between py-1 border-b border-border/50">
-                                        <span className="text-muted-foreground font-medium">Payment Protection</span>
-                                        <span className="font-bold text-emerald-600 dark:text-emerald-400">100% Escrow</span>
+                                        <span className="text-muted-foreground font-medium">Payment method</span>
+                                        <span className="font-bold text-emerald-600 dark:text-emerald-400">Stripe processing</span>
                                     </div>
                                     <div className="flex justify-between py-1">
                                         <span className="text-muted-foreground font-medium">Deposit to Reserve</span>
